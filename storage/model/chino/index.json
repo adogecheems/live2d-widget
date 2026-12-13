@@ -6,7 +6,7 @@
     "textures": [
         "textures/texture_00.png"
     ],
-    "physics:": "physics.json",
+    "physics": "physics.json",
     "layout": {
         "center_x": 0,
         "center_y": -0.2,
